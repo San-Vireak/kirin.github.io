@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kirin | Network Engineering Student</title>
+  <meta name="description" content="Portfolio of Kirin, a network engineering student at GIC: network design, MikroTik, Cisco Packet Tracer and web development.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">Kirin<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Kirin</h1>
+      <p class="tagline">Network Engineering Student &amp; Future Network Administrator</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div class="avatar" aria-hidden="true">K</div>
+        <p>
+          I am a networking student at GIC. I enjoy network design,
+          MikroTik configuration, Cisco Packet Tracer, and web development.
+          I build and document real lab networks so I can learn by doing.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card" data-level="4">
+          <h3>Networking</h3>
+          <p>VLAN, Routing, DHCP, Subnetting</p>
+          <div class="bar"><span></span></div>
+        </div>
+        <div class="skill-card" data-level="4">
+          <h3>MikroTik</h3>
+          <p>RouterOS, Firewall, Wireless</p>
+          <div class="bar"><span></span></div>
+        </div>
+        <div class="skill-card" data-level="4">
+          <h3>Cisco</h3>
+          <p>Packet Tracer, Switching, Router-on-a-stick</p>
+          <div class="bar"><span></span></div>
+        </div>
+        <div class="skill-card" data-level="3">
+          <h3>HTML</h3>
+          <p>Semantic markup, structure</p>
+          <div class="bar"><span></span></div>
+        </div>
+        <div class="skill-card" data-level="3">
+          <h3>CSS</h3>
+          <p>Layout, responsive design</p>
+          <div class="bar"><span></span></div>
+        </div>
+        <div class="skill-card" data-level="2">
+          <h3>JavaScript</h3>
+          <p>DOM, small tools</p>
+          <div class="bar"><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <h3>Campus Network Design</h3>
+          <p>Designed a campus network using VLANs, trunking, DHCP, and router-on-a-stick.</p>
+          <ul class="tags">
+            <li>Cisco Packet Tracer</li><li>VLAN</li><li>DHCP</li><li>Routing</li>
+          </ul>
+          <a href="https://github.com/YOUR-USERNAME/campus-network-design" target="_blank" rel="noopener">View Project →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Student Network Toolkit</h3>
+          <p>A browser-based toolkit for students, such as a subnet / VLSM calculator.</p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <a href="https://github.com/YOUR-USERNAME/student-network-toolkit" target="_blank" rel="noopener">View Project →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>MikroTik Home Lab</h3>
+          <p>A home lab running RouterOS with DHCP, Wi-Fi and firewall rules, fully documented.</p>
+          <ul class="tags">
+            <li>MikroTik RouterOS</li><li>DHCP</li><li>WiFi</li><li>Firewall</li>
+          </ul>
+          <a href="https://github.com/YOUR-USERNAME/mikrotik-home-lab" target="_blank" rel="noopener">View Project →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p class="contact-intro">Open to internships, lab collaboration and networking work.</p>
+      <div class="contact-links">
+        <a href="mailto:your.email@example.com">Email</a>
+        <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://t.me/YOUR-USERNAME" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Kirin. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
